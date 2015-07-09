@@ -1,1 +1,1 @@
-[MineTweaker Collection] (MineTweaker_Collection)
+[MineTweaker Collection] (MineTweaker Collection)
