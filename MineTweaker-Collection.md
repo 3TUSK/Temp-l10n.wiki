@@ -2,6 +2,8 @@ Here I will collect all kinds of available ZenScript method(s) which aren't reco
 
 Current Status: WIP. Welcome to provide more suggestions.
 
+--------
+
 Part 1 [WaterPower by huanghongxun](https://github.com/huanghongxun/WaterPower/)
 ````
 //All input and output are IItemStack, which means oredict entry is invalid.
@@ -26,5 +28,12 @@ Machines.removeSawmillRecipe(input, output);
 ````
 --------
 
-Part 2 [RotaryCraft by Reika]
+Part 2 [RotaryCraft by Reika](https://github.com/ReikaKalseki/RotaryCraft)
 WIP. Coming soon.
+
+--------
+
+Part 3 [Foodcraft by Darost from InfinityStudio](https://github.com/InfinityStudio/FoodCraft)
+WIP. Coming soon.
+
+--------
