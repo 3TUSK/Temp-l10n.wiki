@@ -1,4 +1,4 @@
-Here I will collect all kinds of available ZenScript method(s) which aren't record into MineTweaker Wiki, just for convenience.
+Here I will collect all kinds of available ZenScript method(s) which aren't record into [MineTweaker Wiki](http://minetweaker3.powerofbytes.com/wiki/Main_Page), just for convenience.
 
 Current Status: WIP. Welcome to provide more suggestions.
 
@@ -29,7 +29,22 @@ Machines.removeSawmillRecipe(input, output);
 --------
 
 Part 2 [RotaryCraft by Reika](https://github.com/ReikaKalseki/RotaryCraft)
-WIP. Coming soon.
+````
+import mods.rotarycraft.Grinder;
+import mods.rotarycraft.PluseJet;
+import mods.rotarycraft.Friction;
+
+//Here, both input and output are IIngredient, which means that oredict entry is available.
+//factor is a double which represents the amount of lubricant.
+//**More information demanded**
+Grinder.addRecipe(input, output);
+Grinder.addSeed(input, factor);
+
+//Similar as grinder above.
+PluseJet.addRecipe(input, output);
+
+//Similar as grinder above. Both temperature and time are *integer*.
+Frication.addRecipe(input, output, temperature, time);
 
 --------
 
