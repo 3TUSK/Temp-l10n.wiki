@@ -45,6 +45,7 @@ PluseJet.addRecipe(input, output);
 
 //Similar as grinder above. Both temperature and time are *integer*.
 Frication.addRecipe(input, output, temperature, time);
+````
 
 --------
 
