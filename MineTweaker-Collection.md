@@ -1,6 +1,7 @@
-Here I will collect all kinds of available ZenScript method(s) which aren't record into [MineTweaker Wiki](http://minetweaker3.powerofbytes.com/wiki/Main_Page), just for convenience.
+Here I will collect all kinds of available ZenScript method(s) which aren't recorded into neither [MineTweaker Wiki](http://minetweaker3.powerofbytes.com/wiki/Main_Page) nor [ModTweaker Syntax](http://www.blamejared.com/modtweaker/), just for convenience.
 
 Current Status: WIP. Welcome to provide more suggestions.
+(TerraFirmaCraft? I gave up. I *am* waiting TFC2.)
 
 --------
 
