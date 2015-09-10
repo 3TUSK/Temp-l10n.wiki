@@ -58,7 +58,16 @@ WIP. Coming soon.
 Part 4 [Storage Drawers by jaquadro](https://github.com/jaquadro/StorageDrawers/)
 ````
 import mods.storagedrawers.Compaction;
+import mods.storagedrawers.OreDictionaryWhitelist;
+import mods.storagedrawers.OreDictionaryBlacklist;
 
 //Note: integer must be 4 or 9;otherwise you'll get error.
 Compaction.add(upperLevelStack, lowerLevelStack, integer);
+
+//For oredict convert
+OreDictionaryWhitelist.add(name);
+OreDictionaryBlacklist.add(name);
+//Note that this one is for prefix
+//E.g. add "ore" will disable the conversion among all types of equivalent ores.
+OreDictionaryBlacklist.addPrefix(prefix);
 ````
