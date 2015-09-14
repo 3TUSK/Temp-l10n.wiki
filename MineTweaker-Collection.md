@@ -71,3 +71,26 @@ OreDictionaryBlacklist.add(name);
 //E.g. add "ore" will disable the conversion among all types of equivalent ores.
 OreDictionaryBlacklist.addPrefix(prefix);
 ````
+
+--------
+
+Part 5 [TechReborn by TeamTechReborn](https://github.com/TechReborn/TechReborn/)
+
+````
+//Unfinished. Untested, users own their risk.
+import mods.techreborn.alloySmelter;
+import mods.techreborn.assemblingMachine;
+import mods.techreborn.blastFurnace;
+import mods.techreborn.centrifuge;
+import mods.techreborn.chemicalReactor;
+import mods.techreborn.grinder;
+import mods.techreborn.inplosionCompressor;
+import mods.techreborn.industrialElectrolyzer;
+import mods.techrebron.industrialSawmill;
+import mods.techreborn.lathe;
+import mods.techreborn.plateCuttingMachine;
+
+//Leave here and waiting for finish.
+````
+
+--------
