@@ -82,7 +82,7 @@ import mods.techreborn.alloySmelter;
 import mods.techreborn.assemblingMachine;
 import mods.techreborn.blastFurnace;
 import mods.techreborn.centrifuge;
-import mods.techreborn.chemicalReactor;
+import mods.techreborn.chemicalReactorRecipe;
 import mods.techreborn.grinder;
 import mods.techreborn.inplosionCompressor;
 import mods.techreborn.industrialElectrolyzer;
@@ -90,7 +90,48 @@ import mods.techrebron.industrialSawmill;
 import mods.techreborn.lathe;
 import mods.techreborn.plateCuttingMachine;
 
-//Leave here and waiting for finish.
+//Any parameter end with *Stack* means it doesn't support oredict.
+//tickTime, euPerTick are both integers.
+
+alloySmelter.addRecipe(outputStack, input1, input2, tickTime, euPerTick);
+alloySmelter.removeRecipe(outputStack);
+
+assemblingMachine.addRecipe(outputStack, input1, input2, tickTime, euPerTick);
+assemblingMachine.removeRecipe(outputStack);
+
+//needHeat--->boolean
+blastFurnace.addRecipe(outputStack1, outputStack2, input1, input2, tickTime, euPerTick, needHeat);
+blastFurnace.removeRecipe(outputStack);
+
+centrifuge.addRecipe(outputStack1, outputStack2, outputStack3, outputStack4, input1, input2, tickTime, euPerTick);
+centrifuge.removeRecipe(outputStack);
+
+chemicalReactorRecipe.addRecipe(outputStack1, input1, input2, tickTime, euPerTick);
+chemicalReactorRecipe.removeRecipe(outputStack);
+
+grinder.addRecipe(outputStack1, outputStack2, outputStack3, outputStack4, input1, input2, tickTime, euPerTick);
+grinder.removeRecipe(outputStack);
+
+implosionCompressor.addRecipe(outputStack1, outputStack2, input1, input2, tickTime, euPerTick);
+implosionCompressor.removeRecipe(outputStack);
+
+//inputCell should only for the empty cell
+industrialElectrolyzer.addRecipe(outputStack1, outputStack2, outputStack3, outputStack4, inputCell, input2, tickTime, euPerTick);
+industrialElectrolyzer.removeRecipe(outputStack);
+
+//useOredict--->boolean;
+industrialSawmill.addRecipe(outputStack1, outputStack2, outputStack3, input1, input2, fluidStack, tickTime, euPerTick);
+industrialSawmill.addRecipe(outputStack1, outputStack2, outputStack3, input1, input2, tickTime, euPerTick);
+industrialSawmill.addRecipe(outputStack1, outputStack2, outputStack3, input1, input2, tickTime, euPerTick, useOredict);
+industrialSawmill.addRecipe(outputStack1, outputStack2, outputStack3, input1, input2, tickTime, fluidStack, euPerTick, useOredict);
+industrialSawmill.removeRecipe(outputStack);
+
+lathe.addRecipe(outputStack, input1, ticktime, euPerTick);
+lathe.removeRecipe(outputStack);
+
+plateCuttingMachine.addRecipe(outputStack, input1, ticktime, euPerTick);
+plateCuttingMachine.removeRecipe(outputStack);
+
 ````
 
 --------
