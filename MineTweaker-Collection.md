@@ -123,7 +123,7 @@ industrialElectrolyzer.removeRecipe(outputStack);
 industrialSawmill.addRecipe(outputStack1, outputStack2, outputStack3, input1, input2, fluidStack, tickTime, euPerTick);
 industrialSawmill.addRecipe(outputStack1, outputStack2, outputStack3, input1, input2, tickTime, euPerTick);
 industrialSawmill.addRecipe(outputStack1, outputStack2, outputStack3, input1, input2, tickTime, euPerTick, useOredict);
-industrialSawmill.addRecipe(outputStack1, outputStack2, outputStack3, input1, input2, tickTime, fluidStack, euPerTick, useOredict);
+industrialSawmill.addRecipe(outputStack1, outputStack2, outputStack3, input1, input2, fluidStack, tickTime, euPerTick, useOredict);
 industrialSawmill.removeRecipe(outputStack);
 
 lathe.addRecipe(outputStack, input1, ticktime, euPerTick);
