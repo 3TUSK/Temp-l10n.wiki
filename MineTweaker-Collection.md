@@ -5,7 +5,8 @@ Current Status: WIP. Welcome to provide more suggestions.
 
 --------
 
-Part 1 [WaterPower by huanghongxun](https://github.com/huanghongxun/WaterPower/)
+#####Part 1 [WaterPower by huanghongxun](https://github.com/huanghongxun/WaterPower/)  
+
 ````
 //All input and output are IItemStack, which means oredict entry is invalid.
 //All input and output cannot be null.
@@ -29,7 +30,8 @@ Machines.removeSawmillRecipe(input, output);
 ````
 --------
 
-Part 2 [RotaryCraft by Reika](https://github.com/ReikaKalseki/RotaryCraft)
+#####Part 2 [RotaryCraft by Reika](https://github.com/ReikaKalseki/RotaryCraft)
+
 ````
 import mods.rotarycraft.Grinder;
 import mods.rotarycraft.PluseJet;
@@ -50,12 +52,13 @@ Frication.addRecipe(input, output, temperature, time);
 
 --------
 
-Part 3 [Foodcraft by Darost from InfinityStudio](https://github.com/InfinityStudio/FoodCraft)
+#####Part 3 [Foodcraft by Darost from InfinityStudio](https://github.com/InfinityStudio/FoodCraft)
 WIP. Coming soon.
 
 --------
 
-Part 4 [Storage Drawers by jaquadro](https://github.com/jaquadro/StorageDrawers/)
+#####Part 4 [Storage Drawers by jaquadro](https://github.com/jaquadro/StorageDrawers/)
+
 ````
 import mods.storagedrawers.Compaction;
 import mods.storagedrawers.OreDictionaryWhitelist;
@@ -74,7 +77,7 @@ OreDictionaryBlacklist.addPrefix(prefix);
 
 --------
 
-Part 5 [TechReborn by TeamTechReborn](https://github.com/TechReborn/TechReborn/)
+#####Part 5 [TechReborn by TeamTechReborn](https://github.com/TechReborn/TechReborn/)
 
 ````
 //Unfinished. Untested, users own their risk.
@@ -135,3 +138,17 @@ plateCuttingMachine.removeRecipe(outputStack);
 ````
 
 --------
+
+#####Part 6 [AcademyCraft by LambdaInnovation](https://github.com/LambdaInnovation/AcademyCraft/)
+
+````
+import mods.academycraft.ImagFusor;
+import mods.academycraft.MetalFormer;
+
+//liquidAmount is an integer.
+ImagFusor.addRecipe(outputStack, inputStack, liquidAmount);
+
+MetalFromer.addEtchRecipe(outputStack, inputStack);
+MetalFormer.addInciseRecipe(outputStack, inputStack);
+MetalFormer.addPlateRecipe(outputStack, inputStack);
+````
