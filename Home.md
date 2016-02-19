@@ -4,4 +4,7 @@ Here you will find some useful guideline for translation work, as well as some s
 
 Enjoy!
 
-BUT! It's still WIP.
+However it's still WIP. Well, let's leave something mystical here:
+````
+^([\w\:\. ]*)={1}([ \w\,\.\!\?\=\-\%\$\(\)\:\#\&\<\>\，\。\！\“\”\‘\’\：\；\'\"一-龢]*)\n{1}
+````
