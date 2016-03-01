@@ -6,5 +6,5 @@ Enjoy!
 
 However it's still WIP. Well, let's leave something mystical here:
 ````
-^([\w\:\. ]*)={1}([ \w\,\.\!\?\=\-\%\$\(\)\:\#\&\<\>\，\。\！\“\”\‘\’\：\；\'\"一-龢]*)\n{1}
+([\w\:\. ]*)={1}([ \S]*)\n{0,}
 ````
