@@ -4,7 +4,4 @@ Here you will find some useful guideline for translation work, as well as some s
 
 Enjoy!
 
-However it's still WIP. Well, let's leave something mystical here:
-````
-([\w\:\. ]*)={1}([ \S]*)\n{0,}
-````
+However it's still early WIP.
