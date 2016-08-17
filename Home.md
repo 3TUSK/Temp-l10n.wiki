@@ -5,3 +5,7 @@ Here you will find some useful guideline for translation work, as well as some s
 Enjoy!
 
 However it's still early WIP.
+
+Plan to collect some dev resources. 
+Like, this: https://mcdev-wiki.org/
+Like, this: http://modwiki.temporal-reality.com/mw/index.php/Main_Page
