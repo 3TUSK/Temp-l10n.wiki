@@ -20,7 +20,7 @@ Manageryzy|1.7.10|Mod开发|http://www.261day.com/minecraft-forge%E6%95%99%E7%A8
 
 作者/译者|适用版本|类型|地址|备注
 ------|------|------|------|------
-McJty|1.7.10, 1.8.9, 1.9.4|MOD开发、Wiki|http://modwiki.temporal-reality.com/mw/index.php/Main_Page|McJty这个教程提到了很多关于渲染的东西，有需要的同学可以考虑硬啃一下
+McJty|1.7.10,1.8.9,1.9.4|MOD开发、Wiki|http://modwiki.temporal-reality.com/mw/index.php/Main_Page|McJty这个教程提到了很多关于渲染的东西，有需要的同学可以考虑硬啃一下
 TheGreyGhost|1.7.10|Mod开发|https://github.com/TheGreyGhost/MinecraftByExample|没错这个里面全是案例，但请时刻记住，照抄并不能让你理解背后的原理
 
 本列表大概永远不会完成吧...
