@@ -9,6 +9,7 @@ MinecraftForge|S, C|http://files.minecraftforge.net|https://github.com/Minecraft
 LiteLoader|C|http://www.liteloader.com/|http://develop.liteloader.com/liteloader/LiteLoader|AllRightsReserved
 SpongePowered|S|https://www.spongepowered.org/|https://github.com/SpongePowered/SpongeAPI|MIT
 NOVA|S, C|http://novaapi.net/|https://github.com/NOVA-Team/NOVA-Core|LGPLv3|Inactive
+Meddle|S, C|
 OpenModLoader|S, C|https://openmodloader.xyz/|https://github.com/OpenModLoader/OpenModLoader|MIT
 FabricMC|S, C|N/A|https://github.com/FabricMC/fabric-base|Apache 2.0
 
