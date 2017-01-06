@@ -10,7 +10,8 @@ LiteLoader|C|http://www.liteloader.com/|http://develop.liteloader.com/liteloader
 SpongePowered|S|https://www.spongepowered.org/|https://github.com/SpongePowered/SpongeAPI|MIT
 NOVA|S, C|http://novaapi.net/|https://github.com/NOVA-Team/NOVA-Core|LGPLv3|Inactive
 Meddle|S, C|
-OpenModLoader|S, C|https://openmodloader.xyz/|https://github.com/OpenModLoader/OpenModLoader|MIT
-FabricMC|S, C|N/A|https://github.com/FabricMC/fabric-base|Apache 2.0
+OpenModLoader|S, C|https://openmodloader.xyz/|https://github.com/OpenModLoader/OpenModLoader|MIT|Inactive
+FabricMC|S, C|N/A|https://github.com/FabricMC/fabric-base|Apache 2.0|Inactive
 
+Bukkit? Bukkit is basically dead. Or should we call it spigot instead?
 
