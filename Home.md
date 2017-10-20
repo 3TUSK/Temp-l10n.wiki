@@ -1,7 +1,3 @@
-Welcome to the Temp_LocalizationFile wiki!
-
-Here you will find some useful some secret stuff!
-
-Enjoy!
-
-However it's still early WIP.
+Welcome to the the secret corner of Temp-l10n.  
+Here, you will find something that may or may not be useful for you.  
+Take as you wish, and be aware of the license of those documents.  
