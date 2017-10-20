@@ -1,7 +1,8 @@
-Here is a list of known Minecraft Mod Framework. More likely to be something that cannot be finished.
+Here is a list of known Minecraft Mod Framework.  
+It is an incomplete list. Forever.  
 
 Terminology:
-For "Side" section: S = Server, C = Client.
+For "Side" section: S = Server, C = Client. if both, it's "S, C".
 
 Name|Side|Website|Repository|License|Notes
 ------|------|------|------|------|------
